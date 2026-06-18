@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+    modId="litematica"
+    version="0.17.4"
+    displayName="Litematica"
+    logoFile="litematica.png"
+    authors="masa"
+    description='''
+        Litematica is a client-side schematic mod for Minecraft Java Edition.
+        Allows you to place schematic previews in the world to guide building.
+    '''
+
+[[dependencies.litematica]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.litematica]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"
